@@ -1,0 +1,4 @@
+change_id,code,decision_date,status,cents
+CO-M01,020,2026-10-02,approved,800000
+CO-E01,030,2026-11-02,approved,350000
+CO-F01,040,2026-11-03,pending,600000

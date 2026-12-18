@@ -1,0 +1,5 @@
+code,scope,base_cents,retainage_bps
+010,Sitework,5200000,500
+020,Mechanical,4800000,1000
+030,Electrical,3400000,750
+040,Finishes,2600000,500

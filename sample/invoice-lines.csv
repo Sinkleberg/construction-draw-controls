@@ -1,0 +1,17 @@
+invoice_id,line_no,bill_date,page,code,change_id,description,qty,rate_cents,amount_cents,credit_ref
+SI-001,01,2026-09-05,E01,010,,Sitework progress,1,2250037,2250037,
+ME-001,01,2026-09-10,E01,020,,Mechanical rough-in,1,1500025,1500025,
+EL-001,01,2026-09-14,E01,030,,Electrical rough-in,1,1150016,1150016,
+FI-001,01,2026-09-18,E01,040,,Finish material installation,1,600000,600000,
+SI-002,01,2026-10-05,E02,010,,Sitework progress,1,1640063,1640063,
+ME-002,01,2026-10-07,E02,020,,Mechanical base installation,1,1050075,1050075,
+ME-002,02,2026-10-07,E02,020,CO-M01,Approved ventilation addition,1,350041,350041,
+EL-002,01,2026-10-11,E02,030,,Electrical circuits,1,840084,840084,
+FI-002,01,2026-10-17,E02,040,,Finish installation,1,920053,920053,
+SI-003,01,2026-11-05,E03,010,,Sitework progress,1,669944,669944,
+ME-003,01,2026-11-06,E03,020,,Ductwork and equipment setting,1,1280019,1280019,
+EL-003,01,2026-11-07,E03,030,CO-E01,Approved service outlet change,1,280077,280077,
+CR-003,01,2026-11-10,E03,030,,Credit for returned conduit,-1,95026,-95026,EL-002/01
+FI-003,01,2026-11-12,E04,040,,Finish installation,1,570077,570077,
+FI-004,01,2026-11-18,E04,040,CO-F01,Pending finish upgrade,1,267505,267505,
+FI-005,01,2026-11-22,E04,040,,Additional finish billing,1,780000,780000,

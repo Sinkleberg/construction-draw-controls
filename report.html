@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Construction draw controls</title>
+  <link rel="stylesheet" href="report.css">
+  <script src="evidence/result.js" defer></script>
+  <script src="report.js" defer></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap top"><span class="mark"><span class="icon" aria-hidden="true"><i></i><i></i><i></i></span> Project draw review</span>
+      <span class="fictional">Fictional workshop fit-out</span>
+      <div class="selectors" aria-label="Draw review filters">
+        <label>Draw<select id="period"><option value="D01">01 · September</option><option value="D02">02 · October</option><option value="D03" selected>03 · November</option></select></label>
+        <label>Review<select id="profile"><option value="corrected">Corrected</option><option value="baseline">As submitted</option></select></label>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <p id="error" role="alert" hidden></p>
+    <div class="overview">
+      <section class="hero" aria-labelledby="title">
+        <p id="period-caption" class="eyebrow"></p>
+        <h1 id="title">Construction draw controls</h1>
+        <div class="amounts" id="metrics" aria-label="Selected draw amounts"></div>
+      </section>
+      <aside class="correction" aria-labelledby="case">
+        <p class="case-label">Draw 03 correction</p>
+        <h2 id="case">Work code changes retainage</h2>
+        <p id="case-amount" class="case-amount"></p>
+        <p id="case-detail"></p>
+        <a id="case-source" class="case-link">Open original invoice line</a>
+      </aside>
+    </div>
+
+    <section class="schedule" aria-labelledby="schedule-heading">
+      <div class="schedule-head"><div><h2 id="schedule-heading">Schedule of values</h2><p id="schedule-note"></p></div>
+        <a class="text-link" href="exhibits.html">Open printable invoice exhibits</a></div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable schedule of values">
+        <table>
+          <thead><tr><th scope="col">Work code</th><th class="number" scope="col">Authorized</th>
+            <th class="number" scope="col">Prior gross</th><th class="number" scope="col">Current gross</th>
+            <th class="number" scope="col">Current retainage</th><th class="number" scope="col">Current net</th>
+            <th class="number" scope="col">Cumulative gross</th></tr></thead>
+          <tbody id="schedule"></tbody>
+          <tfoot id="totals"></tfoot>
+        </table>
+      </div>
+    </section>
+
+    <section id="invoice-detail" class="schedule detail" aria-labelledby="detail-title" hidden>
+      <div class="schedule-head"><div><h2 id="detail-title"></h2><p id="detail-note"></p></div></div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Approved invoice line details">
+        <table><thead><tr><th scope="col">Original invoice</th><th scope="col">Invoice date</th>
+          <th scope="col">Work allowance</th><th scope="col" class="number">Signed amount</th></tr></thead>
+          <tbody id="detail-rows"></tbody></table>
+      </div>
+    </section>
+    <section class="exceptions" aria-labelledby="holds-heading">
+      <div class="holds-head"><h2 id="holds-heading">Held claims</h2><span id="held-total"></span></div>
+      <div id="held" class="held"></div>
+    </section>
+    <footer><span id="lock-status"></span><a class="text-link" href="evidence/result.json">Read structured evidence</a></footer>
+  </main>
+</body>
+</html>

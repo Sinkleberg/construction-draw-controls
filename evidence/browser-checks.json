@@ -1,0 +1,30 @@
+{
+  "browser": "Chromium 160.0.8195.19",
+  "mode": "file:// offline --disable-gpu",
+  "dimensions": [
+    2880,
+    1800
+  ],
+  "checks": [
+    "corrected third draw on open",
+    "modeled corrected monetary values",
+    "concrete wrong-rate control",
+    "three held claims after correction",
+    "held amount ties to source",
+    "line-level invoice exhibit anchor",
+    "desktop layout fits",
+    "approved electrical invoices include the signed credit",
+    "credit link opens original source exhibit line",
+    "baseline net and hold updated",
+    "second draw identical in both versions",
+    "second draw independently quoted",
+    "original ductwork work code and signed amount",
+    "four individually printable exhibit sections",
+    "page breaks isolate each exhibit",
+    "mobile document fits viewport",
+    "wide schedule scroll remains keyboard focusable",
+    "no external requests",
+    "no browser errors",
+    "high-resolution buyer image"
+  ]
+}
