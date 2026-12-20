@@ -1,5 +1,7 @@
 # Construction draw controls
 
+![A construction schematic shows how correcting a fictional draw work code avoided a modeled 320 dollar overstatement.](evidence/cover.png)
+
 [Open the interactive review](report.html) · [View the buyer preview](evidence/draw-controls.png) · [Open the printable invoice exhibits](exhibits.html) · [Inspect the structured evidence](evidence/result.json)
 
 This fictional workshop fit-out has three monthly progress draws, four schedule-of-values lines, two approved change orders and one pending change. The model ties each claim to an original dated invoice line and keeps the first two modeled approvals locked.
